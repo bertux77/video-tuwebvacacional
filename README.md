@@ -13,6 +13,18 @@ Cada sitio está optimizado para el **SEO local**, integra **motores de reservas
 
 ---
 
+## 🎬 Descripción del vídeo
+
+El vídeo es un **timelapse de la construcción de una villa espectacular**, grabado con **diferentes movimientos de cámara y ángulos aéreos**.  
+A lo largo de la secuencia, se observa cómo **la estructura de la villa cobra vida poco a poco**, mostrando cada fase del proceso constructivo hasta llegar al resultado final: una **propiedad moderna, rodeada de un paisaje impresionante**.
+
+El montaje transmite **progreso, elegancia y detalle**, valores que reflejan la filosofía de TuWebVacacional.com:  
+crear **proyectos web sólidos, estructurados y de alto nivel visual**, igual que una villa bien diseñada.  
+
+🎯 Este vídeo se utiliza como **hero background** en la página principal, aportando sensación de movimiento, lujo y profesionalidad.
+
+---
+
 ## 📦 Archivo
 
 - **Nombre:** `header-tu-web-vacacional.mp4`
